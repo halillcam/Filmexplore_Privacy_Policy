@@ -26,7 +26,7 @@ Bu politika, Filmexplore mobil uygulamasının ("uygulama") hangi verileri nası
 
 **Değişiklikler.** Bu politika güncellendiğinde yeni sürüm bu sayfada yayımlanır ve yukarıdaki tarih değiştirilir.
 
-**İletişim.** Sorularınız için: [E-POSTA ADRESİNİZ]
+**İletişim.** Sorularınız için: [halil.cam0020@gmail.com]
 
 [Sayfa Başına Dön](#top)
 
@@ -52,7 +52,7 @@ This policy explains what data the Filmexplore mobile app ("the app") processes 
 
 **Changes.** When this policy changes, the new version is published on this page and the date above is updated.
 
-**Contact.** For questions: [YOUR EMAIL ADDRESS]
+**Contact.** For questions: [halil.cam0020@gmail.com]
 
 [Back to Top](#top)
 
@@ -78,7 +78,7 @@ Diese Erklärung beschreibt, welche Daten die mobile App Filmexplore („die App
 
 **Änderungen.** Bei Änderungen wird die neue Fassung auf dieser Seite veröffentlicht und das obige Datum aktualisiert.
 
-**Kontakt.** Bei Fragen: [IHRE E-MAIL-ADRESSE]
+**Kontakt.** Bei Fragen: [halil.cam0020@gmail.com]
 
 [Nach oben](#top)
 
@@ -104,7 +104,7 @@ Cette politique explique quelles données l'application mobile Filmexplore (« l
 
 **Modifications.** En cas de modification, la nouvelle version est publiée sur cette page et la date ci-dessus est mise à jour.
 
-**Contact.** Pour toute question : [VOTRE ADRESSE E-MAIL]
+**Contact.** Pour toute question : [halil.cam0020@gmail.com]
 
 [Retour en haut](#top)
 
@@ -130,7 +130,7 @@ Questa informativa spiega quali dati tratta l'app mobile Filmexplore ("l'app") e
 
 **Modifiche.** In caso di modifiche, la nuova versione viene pubblicata su questa pagina e la data sopra viene aggiornata.
 
-**Contatti.** Per domande: [IL TUO INDIRIZZO E-MAIL]
+**Contatti.** Per domande: [halil.cam0020@gmail.com]
 
 [Torna su](#top)
 
@@ -156,7 +156,7 @@ Esta política explica qué datos trata la aplicación móvil Filmexplore («la 
 
 **Cambios.** Si esta política cambia, la nueva versión se publicará en esta página y se actualizará la fecha anterior.
 
-**Contacto.** Para cualquier consulta: [TU CORREO ELECTRÓNICO]
+**Contacto.** Para cualquier consulta: [halil.cam0020@gmail.com]
 
 [Volver arriba](#top)
 
@@ -182,6 +182,6 @@ Esta política explica qué datos trata la aplicación móvil Filmexplore («la 
 
 **Изменения.** При изменении политики новая версия публикуется на этой странице, а дата выше обновляется.
 
-**Контакты.** По вопросам: [ВАШ АДРЕС ЭЛЕКТРОННОЙ ПОЧТЫ]
+**Контакты.** По вопросам: [halil.cam0020@gmail.com]
 
 [Наверх](#top)
